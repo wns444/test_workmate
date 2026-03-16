@@ -19,6 +19,8 @@ python -m src --files data/math.csv data/programming.csv --report median-coffee
 
 ## Пример вывода
 
+[Скриншот результата](/docs/result.png)
+
 ```text
 +---------------------+---------------------+
 | Student             |   Median Coffee Spent |
@@ -34,6 +36,8 @@ python -m src --files data/math.csv data/programming.csv --report median-coffee
 ```
 
 ## Запуск тестов
+
+[Скриншот тестов](/docs/test_result.png)
 
 ```bash
 pytest tests/
